@@ -1,5 +1,12 @@
 # Changelog
 
+## [22.3.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v22.2.0...arize-phoenix-v22.3.0) (2026-12-08)
+
+
+### Features
+
+* **cli:** add px experiment export command ([#17080](https://github.com/Arize-ai/phoenix/issues/17080)) ([89fd938](https://github.com/Arize-ai/phoenix/commit/89fd938d6222c86706e5df29d0572d256269dac2))
+
 ## [22.2.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v22.1.0...arize-phoenix-v22.2.0) (2026-12-08)
 
 
